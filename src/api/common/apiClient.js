@@ -12,7 +12,7 @@ import { getToken, removeToken } from "../../utils/tokenStorage";
 
 /** 백엔드 주소. .env 파일의 VITE_API_BASE_URL 로 변경할 수 있습니다. */
 const BASE_URL = (
-  import.meta.env?.VITE_API_BASE_URL ?? "http://localhost:8080"
+  import.meta.env?.VITE_API_BASE_URL ?? "http://learningworks:8080"
 ).replace(/\/+$/, "");
 
 /** 응답에 error 메시지가 없을 때 사용할 기본 메시지 */
